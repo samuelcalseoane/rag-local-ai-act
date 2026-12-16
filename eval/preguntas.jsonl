@@ -1,0 +1,22 @@
+{"id": "q01", "question": "¿Cómo define el Reglamento un sistema de IA?", "expected_sections": ["Artículo 3"]}
+{"id": "q02", "question": "¿Qué deben hacer los proveedores y responsables del despliegue para garantizar la alfabetización en IA de su personal?", "expected_sections": ["Artículo 4"]}
+{"id": "q03", "question": "¿Está permitido usar sistemas de IA para la puntuación social de personas?", "expected_sections": ["Artículo 5"]}
+{"id": "q04", "question": "¿Se puede utilizar el reconocimiento de emociones en el lugar de trabajo o en centros educativos?", "expected_sections": ["Artículo 5"]}
+{"id": "q05", "question": "¿Cuándo se considera que un sistema de IA es de alto riesgo?", "expected_sections": ["Artículo 6", "Anexo III"]}
+{"id": "q06", "question": "¿Los sistemas de IA usados para seleccionar candidatos en procesos de contratación son de alto riesgo?", "expected_sections": ["Anexo III", "Artículo 6"]}
+{"id": "q07", "question": "¿Qué requisitos de calidad y gobernanza deben cumplir los datos de entrenamiento de un sistema de alto riesgo?", "expected_sections": ["Artículo 10"]}
+{"id": "q08", "question": "¿Qué registros automáticos de eventos debe permitir un sistema de IA de alto riesgo?", "expected_sections": ["Artículo 12"]}
+{"id": "q09", "question": "¿Qué exige el Reglamento sobre la supervisión humana de los sistemas de alto riesgo?", "expected_sections": ["Artículo 14"]}
+{"id": "q10", "question": "¿Qué obligaciones tienen los responsables del despliegue de sistemas de IA de alto riesgo?", "expected_sections": ["Artículo 26"]}
+{"id": "q11", "question": "¿Quién debe realizar una evaluación de impacto sobre los derechos fundamentales?", "expected_sections": ["Artículo 27"]}
+{"id": "q12", "question": "¿Hay que informar a las personas de que están interactuando con un chatbot?", "expected_sections": ["Artículo 50"]}
+{"id": "q13", "question": "¿Qué obligaciones hay respecto a las ultrasuplantaciones o deepfakes?", "expected_sections": ["Artículo 50"]}
+{"id": "q14", "question": "¿A partir de qué cantidad de cálculo de entrenamiento se presume que un modelo de IA de uso general tiene riesgo sistémico?", "expected_sections": ["Artículo 51"]}
+{"id": "q15", "question": "¿Qué deben poner a disposición los proveedores de modelos de IA de uso general?", "expected_sections": ["Artículo 53"]}
+{"id": "q16", "question": "¿Qué son los espacios controlados de pruebas para la IA?", "expected_sections": ["Artículo 57"]}
+{"id": "q17", "question": "¿Cuál es la multa máxima por incumplir las prohibiciones del artículo 5?", "expected_sections": ["Artículo 99"]}
+{"id": "q18", "question": "¿Desde cuándo se aplica el Reglamento?", "expected_sections": ["Artículo 113"]}
+{"id": "f01", "question": "¿Cuál es el plazo para presentar la declaración de la renta en España?", "expected_sections": []}
+{"id": "f02", "question": "¿Quién ganó el Mundial de fútbol de 2022?", "expected_sections": []}
+{"id": "f03", "question": "¿Cuál es el precio máximo de la electricidad para consumidores domésticos?", "expected_sections": []}
+{"id": "f04", "question": "¿Cuántos días de vacaciones pagadas tiene un trabajador según el Estatuto de los Trabajadores?", "expected_sections": []}

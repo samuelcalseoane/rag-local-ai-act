@@ -1,0 +1,10 @@
+[project]
+name = "rag-local-ai-act"
+version = "0.1.0"
+description = "Asistente documental local (RAG) sobre el Reglamento europeo de Inteligencia Artificial"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

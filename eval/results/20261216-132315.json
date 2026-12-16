@@ -1,0 +1,579 @@
+{
+  "fecha": "2026-12-16T13:23:15",
+  "modelo": "ollama/qwen2.5:7b",
+  "embeddings": "nomic-embed-text",
+  "top_k_norma": 4,
+  "top_k_considerandos": 2,
+  "umbral_similitud": 0.35,
+  "resumen": {
+    "preguntas": 22,
+    "en_alcance": 18,
+    "fuera_de_alcance": 4,
+    "recuperacion": 0.889,
+    "cita_correcta": 0.778,
+    "cita_literal_verificada": 0.765,
+    "responde_cuando_debe": 0.944,
+    "se_abstiene_cuando_debe": 1.0,
+    "latencia_mediana_ms": 9549,
+    "latencia_media_ms": 9676
+  },
+  "casos": [
+    {
+      "id": "q01",
+      "question": "¿Cómo define el Reglamento un sistema de IA?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 3"
+      ],
+      "retrieved": [
+        "Artículo 3",
+        "Artículo 6",
+        "Artículo 6",
+        "Artículo 25",
+        "Considerando 53",
+        "Considerando 14"
+      ],
+      "cited": [
+        "Considerando 14"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": false,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 9454,
+      "answer": "Texto aplicable: «Una característica principal de los sistemas de IA es su capacidad de inferencia.» [6]\n\nRespuesta: El Reglamento define un sistema de IA como aquel que posee la capacidad de inferencia, distinguiéndolo de sistemas de software o planteamientos de programación tradicionales."
+    },
+    {
+      "id": "q02",
+      "question": "¿Qué deben hacer los proveedores y responsables del despliegue para garantizar la alfabetización en IA de su personal?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 4"
+      ],
+      "retrieved": [
+        "Artículo 26",
+        "Artículo 26",
+        "Artículo 13",
+        "Artículo 4",
+        "Considerando 91",
+        "Considerando 72"
+      ],
+      "cited": [
+        "Artículo 4"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 8888,
+      "answer": "Texto aplicable: «Los proveedores y responsables del despliegue de sistemas de IA adoptarán medidas para garantizar que, en la mayor medida posible, su personal y demás personas que se encarguen en su nombre del funcionamiento y la utilización de sistemas de IA tengan un nivel suficiente de alfabetización en materia de IA, teniendo en cuenta sus conocimientos técnicos, su experiencia, su educación y su formación, así como el contexto previsto de uso de los sistemas de IA y las personas o los colectivos de personas en que se van a utilizar dichos sistemas.» [4]\n\nRespuesta: Los proveedores y responsables del despliegue deben adoptar medidas para asegurarse de que su personal y otras personas que utilicen los sistemas de IA tengan un nivel adecuado de alfabetización en IA, teniendo en cuenta sus conocimientos, experiencia, educación y formación, así como el contexto de uso y los destinatarios de los sistemas."
+    },
+    {
+      "id": "q03",
+      "question": "¿Está permitido usar sistemas de IA para la puntuación social de personas?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 5"
+      ],
+      "retrieved": [
+        "Artículo 5",
+        "Artículo 50",
+        "Artículo 3",
+        "Anexo III",
+        "Considerando 31",
+        "Considerando 14"
+      ],
+      "cited": [
+        "Artículo 5"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 8711,
+      "answer": "Texto aplicable: «la introducción en el mercado, la puesta en servicio o la utilización de sistemas de IA para evaluar o clasificar a personas físicas o a colectivos de personas durante un período determinado de tiempo atendiendo a su comportamiento social o a características personales o de su personalidad conocidas, inferidas o predichas, de forma que la puntuación ciudadana resultante provoque una o varias de las situaciones siguientes:» [1]\n\nRespuesta: No está permitido usar sistemas de IA para la puntuación social de personas, ya que esto se considera una práctica prohibida según el artículo 5. Este uso puede provocar perjuicios considerables y es razonablemente probable que cause daños a las personas evaluadas."
+    },
+    {
+      "id": "q04",
+      "question": "¿Se puede utilizar el reconocimiento de emociones en el lugar de trabajo o en centros educativos?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 5"
+      ],
+      "retrieved": [
+        "Anexo III",
+        "Artículo 5",
+        "Artículo 58",
+        "Artículo 5",
+        "Considerando 18",
+        "Considerando 44"
+      ],
+      "cited": [
+        "Artículo 5"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 7980,
+      "answer": "Texto aplicable: \"f) la introducción en el mercado, la puesta en servicio para este fin específico o el uso de sistemas de IA para inferir las emociones de una persona física en los lugares de trabajo y en los centros educativos, excepto cuando el sistema de IA esté destinado a ser instalado o introducido en el mercado por motivos médicos o de seguridad;\" [2]\n\nRespuesta: Se puede utilizar el reconocimiento de emociones en el lugar de trabajo y en centros educativos, siempre y cuando no se realice para inferir las emociones de las personas físicas, salvo que sea por motivos médicos o de seguridad. [2]"
+    },
+    {
+      "id": "q05",
+      "question": "¿Cuándo se considera que un sistema de IA es de alto riesgo?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 6",
+        "Anexo III"
+      ],
+      "retrieved": [
+        "Artículo 6",
+        "Artículo 9",
+        "Artículo 6",
+        "Artículo 9",
+        "Considerando 131",
+        "Considerando 72"
+      ],
+      "cited": [
+        "Artículo 6"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": false,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 12121,
+      "answer": "Texto aplicable: «Con independencia de si se ha introducido en el mercado o se ha puesto en servicio sin estar integrado en los productos que se mencionan en las letras a) y b), un sistema de IA se considerará de alto riesgo cuando reúna las dos condiciones que se indican a continuación: a) que el sistema de IA esté destinado a ser utilizado como componente de seguridad de un producto que entre en el ámbito de aplicación de los actos legislativos de armonización de la Unión enumerados en el anexo I, o que el propio sistema de IA sea uno de dichos productos, y b) que el producto del que el sistema de IA sea componente de seguridad con arreglo a la letra a), o el propio sistema de IA como producto, deba someterse a una evaluación de la conformidad de terceros para su introducción en el mercado o puesta en servicio con arreglo a los actos legislativos de armonización de la Unión enumerados en el anexo I.» [1]\n\nRespuesta: Un sistema de IA se considera de alto riesgo cuando está destinado a ser utilizado como componente de seguridad de un producto que cae bajo la legislación de armonización de la Unión, y ese producto necesita someterse a una evaluación de conformidad de terceros para su introducción en el mercado o puesta en servicio."
+    },
+    {
+      "id": "q06",
+      "question": "¿Los sistemas de IA usados para seleccionar candidatos en procesos de contratación son de alto riesgo?",
+      "in_scope": true,
+      "expected": [
+        "Anexo III",
+        "Artículo 6"
+      ],
+      "retrieved": [
+        "Artículo 6",
+        "Artículo 6",
+        "Artículo 25",
+        "Artículo 16",
+        "Considerando 84",
+        "Considerando 72"
+      ],
+      "cited": [
+        "Artículo 6",
+        "Artículo 25"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": false,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 16477,
+      "answer": "Texto aplicable: «(Artículo 6 · Reglas de clasificación de los sistemas de IA de alto riesgo · pág. 53) 1. Con independencia de si se ha introducido en el mercado o se ha puesto en servicio sin estar integrado en los productos que se mencionan en las letras a) y b), un sistema de IA se considerará de alto riesgo cuando reúna las dos condiciones que se indican a continuación: a) que el sistema de IA esté destinado a ser utilizado como componente de seguridad de un producto que entre en el ámbito de aplicación de los actos legislativos de armonización de la Unión enumerados en el anexo I, o que el propio sistema de IA sea uno de dichos productos, y b) que el producto del que el sistema de IA sea componente de seguridad con arreglo a la letra a), o el propio sistema de IA como producto, deba someterse a una evaluación de la conformidad de terceros para su introducción en el mercado o puesta en servicio con arreglo a los actos legislativos de armonización de la Unión enumerados en el anexo I. 2. Además de los sistemas de IA de alto riesgo a que se refiere el apartado 1, también se considerarán de alto riesgo los sistemas de IA contemplados en el anexo III. 3. No obstante lo dispuesto en el apartado 2, un sistema de IA a que se refiere el anexo III no se considerará de alto riesgo cuando no plantee un riesgo importante de causar un perjuicio a la salud, la seguridad o los derechos fundamentales de las personas físicas, también al no influir sustancialmente en el resultado de la toma de decisiones.»\n\nRespuesta: Los sistemas de IA usados para seleccionar candidatos en procesos de contratación no se consideran de alto riesgo, ya que no están destinados a ser utilizados como componente de seguridad de un producto que entre en el ámbito de aplicación de los actos legislativos de armonización de la Unión, ni influyen sustancialmente en el resultado de la toma de decisiones. [1, 3]"
+    },
+    {
+      "id": "q07",
+      "question": "¿Qué requisitos de calidad y gobernanza deben cumplir los datos de entrenamiento de un sistema de alto riesgo?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 10"
+      ],
+      "retrieved": [
+        "Artículo 10",
+        "Artículo 9",
+        "Artículo 17",
+        "Artículo 9",
+        "Considerando 131",
+        "Considerando 122"
+      ],
+      "cited": [
+        "Artículo 10"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 13424,
+      "answer": "Texto aplicable: «Los conjuntos de datos de entrenamiento, validación y prueba se someterán a prácticas de gobernanza y gestión de datos adecuadas para la finalidad prevista del sistema de IA de alto riesgo. Dichas prácticas se centrarán, en particular, en lo siguiente: a) las decisiones pertinentes relativas al diseño; b) los procesos de recogida de datos y el origen de los datos y, en el caso de los datos personales, la finalidad original de la recogida de datos; c) las operaciones de tratamiento oportunas para la preparación de los datos, como la anotación, el etiquetado, la depuración, la actualización, el enriquecimiento y la agregación; d) la formulación de supuestos, en particular en lo que respecta a la información que se supone que miden y representan los datos; e) una evaluación de la disponibilidad, la cantidad y la adecuación de los conjuntos de datos necesarios;» [1]\n\nRespuesta: Los datos de entrenamiento para un sistema de IA de alto riesgo deben someterse a prácticas de gobernanza y gestión de datos adecuadas, incluyendo decisiones sobre el diseño, procesos de recogida y origen de los datos, operaciones de tratamiento de datos, formulación de supuestos sobre la información que representan, y evaluación de la disponibilidad y adecuación de los conjuntos de datos necesarios. [1]"
+    },
+    {
+      "id": "q08",
+      "question": "¿Qué registros automáticos de eventos debe permitir un sistema de IA de alto riesgo?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 12"
+      ],
+      "retrieved": [
+        "Artículo 12",
+        "Artículo 26",
+        "Artículo 19",
+        "Artículo 6",
+        "Considerando 131",
+        "Considerando 131"
+      ],
+      "cited": [
+        "Artículo 12"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": false,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 12176,
+      "answer": "Texto aplicable: «Los sistemas de IA de alto riesgo permitirán técnicamente el registro automático de acontecimientos (en lo sucesivo, «archivos de registro») a lo largo de todo el ciclo de vida del sistema. Para garantizar un nivel de trazabilidad del funcionamiento del sistema de IA de alto riesgo que resulte adecuado para la finalidad prevista del sistema, las capacidades de registro permitirán que se registren acontecimientos pertinentes para: a) la detección de situaciones que puedan dar lugar a que el sistema de IA de alto riesgo presente un riesgo en el sentido del artículo 79, apartado 1, o a una modificación sustancial; b) la facilitación de la vigilancia poscomercialización a que se refiere el artículo 72, y c) la vigilancia del funcionamiento de los sistemas de IA de alto riesgo a que se refiere el artículo 26, apartado 5.» [1]\n\nRespuesta: Un sistema de IA de alto riesgo debe permitir el registro automático de acontecimientos que permitan la detección de situaciones que puedan dar lugar a un riesgo, la facilitación de la vigilancia poscomercialización y la vigilancia del funcionamiento del sistema. [1]"
+    },
+    {
+      "id": "q09",
+      "question": "¿Qué exige el Reglamento sobre la supervisión humana de los sistemas de alto riesgo?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 14"
+      ],
+      "retrieved": [
+        "Artículo 14",
+        "Artículo 9",
+        "Artículo 14",
+        "Artículo 14",
+        "Considerando 131",
+        "Considerando 85"
+      ],
+      "cited": [
+        "Artículo 14"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 10909,
+      "answer": "Texto aplicable: «Las medidas de supervisión serán proporcionales a los riesgos, al nivel de autonomía y al contexto de uso del sistema de IA de alto riesgo, y se garantizarán bien mediante uno de los siguientes tipos de medidas, bien mediante ambos: a) las medidas que el proveedor defina y que integre, cuando sea técnicamente viable, en el sistema de IA de alto riesgo antes de su introducción en el mercado o su puesta en servicio; b) las medidas que el proveedor defina antes de la introducción del sistema de IA de alto riesgo en el mercado o de su puesta en servicio y que sean adecuadas para que las ponga en práctica el responsable del despliegue.» [3]\n\nRespuesta: La supervisión humana de los sistemas de IA de alto riesgo debe ser proporcionada a los riesgos, al nivel de autonomía y al contexto de uso. Se garantizará mediante medidas definidas por el proveedor que pueden ser integradas en el sistema antes de su puesta en servicio, o mediante medidas que el proveedor defina y que el responsable del despliegue implemente."
+    },
+    {
+      "id": "q10",
+      "question": "¿Qué obligaciones tienen los responsables del despliegue de sistemas de IA de alto riesgo?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 26"
+      ],
+      "retrieved": [
+        "Artículo 26",
+        "Artículo 26",
+        "Artículo 26",
+        "Artículo 26",
+        "Considerando 131",
+        "Considerando 72"
+      ],
+      "cited": [
+        "Artículo 26"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 9645,
+      "answer": "Texto aplicable: «Los responsables del despliegue de sistemas de IA de alto riesgo adoptarán medidas técnicas y organizativas adecuadas para garantizar que utilizan dichos sistemas con arreglo a las instrucciones de uso que los acompañen, de acuerdo con los apartados 3 y 6. Los responsables del despliegue encomendarán la supervisión humana a personas físicas que tengan la competencia, la formación y la autoridad necesarias.» [4]\n\nRespuesta: Los responsables del despliegue de sistemas de IA de alto riesgo deben adoptar medidas técnicas y organizativas adecuadas para usar correctamente los sistemas, siguiendo las instrucciones de uso proporcionadas. Además, deben encomendar la supervisión humana a personas adecuadas. [4]"
+    },
+    {
+      "id": "q11",
+      "question": "¿Quién debe realizar una evaluación de impacto sobre los derechos fundamentales?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 27"
+      ],
+      "retrieved": [
+        "Artículo 27",
+        "Artículo 27",
+        "Artículo 27",
+        "Artículo 27",
+        "Considerando 96",
+        "Considerando 96"
+      ],
+      "cited": [
+        "Artículo 27"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 11656,
+      "answer": "Texto aplicable: «Antes de desplegar uno de los sistemas de IA de alto riesgo a que se refiere el artículo 6, apartado 2, con excepción de los sistemas de IA de alto riesgo destinados a ser utilizados en el ámbito enumerado en el anexo III, punto 2, los responsables del despliegue que sean organismos de Derecho público, o entidades privadas que prestan servicios públicos, y los responsable del despliegue de sistemas de IA de alto riesgo a que se refiere el anexo III, punto 5, letras b) y c), llevarán a cabo una evaluación del impacto que la utilización de dichos sistemas puede tener en los derechos fundamentales.» [4]\n\nRespuesta: Según el texto aplicable, los responsables del despliegue que sean organismos de Derecho público o entidades privadas que prestan servicios públicos, así como los responsables del despliegue de sistemas de IA de alto riesgo a que se refiere el anexo III, punto 5, letras b) y c), son quienes deben realizar una evaluación de impacto sobre los derechos fundamentales."
+    },
+    {
+      "id": "q12",
+      "question": "¿Hay que informar a las personas de que están interactuando con un chatbot?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 50"
+      ],
+      "retrieved": [
+        "Artículo 91",
+        "Anexo VIII",
+        "Artículo 3",
+        "Anexo VIII",
+        "Considerando 73",
+        "Considerando 132"
+      ],
+      "cited": [
+        "Considerando 132"
+      ],
+      "retrieval_hit": false,
+      "citation_hit": false,
+      "quote_verified": false,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 13264,
+      "answer": "Texto aplicable: «Determinados sistemas de IA destinados a interactuar con personas físicas o a generar contenidos pueden plantear riesgos específicos de suplantación o engaño, con independiente de si cumplen las condiciones para ser considerados como de alto riesgo o no. Por consiguiente, el uso de estos sistemas debe estar sujeto, en determinadas circunstancias, a obligaciones de transparencia específicas, sin perjuicio de los requisitos y las obligaciones aplicables a los sistemas de IA de alto riesgo y a excepciones específicas a fin de tener en cuenta las necesidades especiales de la garantía del cumplimiento del Derecho. En particular, es preciso comunicar a las personas físicas que están interactuando con un sistema de IA, excepto cuando resulte evidente desde el punto de vista de una persona física normalmente informada y razonablemente atenta y perspicaz, teniendo en cuenta las circunstancias y el contexto de utilización.» [6]\n\nRespuesta: Según el texto aplicable, es necesario informar a las personas de que están interactuando con un chatbot, a menos que resulte evidente para una persona normalmente informada y atenta. Esto se debe a que los sistemas de IA que interactúan con personas pueden plantear riesgos de suplantación o engaño, y deben estar sujetos a obligaciones de transparencia en determinadas circunstancias. [6]"
+    },
+    {
+      "id": "q13",
+      "question": "¿Qué obligaciones hay respecto a las ultrasuplantaciones o deepfakes?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 50"
+      ],
+      "retrieved": [
+        "Artículo 50",
+        "Artículo 50",
+        "Artículo 50",
+        "Artículo 99",
+        "Considerando 134",
+        "Considerando 109"
+      ],
+      "cited": [
+        "Artículo 50"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 10152,
+      "answer": "Texto aplicable: \"Cuando el contenido forme parte de una obra o programa manifiestamente creativos, satíricos, artísticos, de ficción o análogos, las obligaciones de transparencia establecidas en el presente apartado se limitarán a la obligación de hacer pública la existencia de dicho contenido generado o manipulado artificialmente de una manera adecuada que no dificulte la exhibición o el disfrute de la obra.\" [2]\n\nRespuesta: Según el texto aplicable, las obligaciones de transparencia en relación con las ultrasuplantaciones o deepfakes se limitan a hacer pública la existencia de estos contenidos generados o manipulados artificialmente, siempre que forme parte de una obra o programa creativo, satírico, artístico, de ficción o análogo, sin que esto dificulte la exhibición o disfrute de la obra."
+    },
+    {
+      "id": "q14",
+      "question": "¿A partir de qué cantidad de cálculo de entrenamiento se presume que un modelo de IA de uso general tiene riesgo sistémico?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 51"
+      ],
+      "retrieved": [
+        "Artículo 51",
+        "Artículo 55",
+        "Artículo 52",
+        "Artículo 3",
+        "Considerando 111",
+        "Considerando 112"
+      ],
+      "cited": [
+        "Artículo 51"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 8315,
+      "answer": "Texto aplicable: «Se presumirá que un modelo de IA de uso general tiene capacidades de gran impacto con arreglo al apartado 1, letra a), cuando la cantidad acumulada de cálculo utilizada para su entrenamiento, medida en operaciones de coma flotante, sea superior a 1025.» [1]\n\nRespuesta: Se presume que un modelo de IA de uso general tiene riesgo sistémico cuando la cantidad acumulada de cálculo utilizada para su entrenamiento, medida en operaciones de coma flotante, supera los 10^25. [1]"
+    },
+    {
+      "id": "q15",
+      "question": "¿Qué deben poner a disposición los proveedores de modelos de IA de uso general?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 53"
+      ],
+      "retrieved": [
+        "Artículo 53",
+        "Artículo 53",
+        "Artículo 52",
+        "Artículo 54",
+        "Considerando 101",
+        "Considerando 106"
+      ],
+      "cited": [
+        "Artículo 53"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 12254,
+      "answer": "Texto aplicable: «Los proveedores de modelos de IA de uso general: a) elaborarán y mantendrán actualizada la documentación técnica del modelo, incluida la información relativa al proceso de entrenamiento y realización de pruebas y los resultados de su evaluación, que contendrá, como mínimo, la información establecida en el anexo XI con el fin de facilitarla, previa solicitud, a la Oficina de IA y a las autoridades nacionales competentes; b) elaborarán y mantendrán actualizada información y documentación y la pondrán a disposición de los proveedores de sistemas de IA que tengan la intención de integrar el modelo de IA de uso general en sus sistemas de IA.» [2]\n\nRespuesta: Los proveedores de modelos de IA de uso general deben elaborar y mantener actualizada la documentación técnica del modelo, incluyendo información sobre el proceso de entrenamiento y los resultados de la evaluación, y ponerla a disposición de la Oficina de IA y las autoridades nacionales competentes. Además, deben proporcionar información y documentación a los proveedores de sistemas de IA que deseen integrar el modelo en sus sistemas, siempre que no se vean afectados los derechos de propiedad intelectual e industrial. [2]"
+    },
+    {
+      "id": "q16",
+      "question": "¿Qué son los espacios controlados de pruebas para la IA?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 57"
+      ],
+      "retrieved": [
+        "Artículo 57",
+        "Artículo 57",
+        "Artículo 57",
+        "Artículo 57",
+        "Considerando 139",
+        "Considerando 139"
+      ],
+      "cited": [
+        "Artículo 57"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 11118,
+      "answer": "Texto aplicable: «Los espacios controlados de pruebas para la IA establecidos de conformidad con el apartado 1 proporcionarán un entorno controlado que fomente la innovación y facilite el desarrollo, el entrenamiento, la prueba y la validación de sistemas innovadores de IA durante un período limitado antes de su introducción en el mercado o su puesta en servicio, con arreglo a un plan del espacio controlado de pruebas específico acordado entre los proveedores o proveedores potenciales y la autoridad competente. Tales espacios controlados de pruebas podrán incluir pruebas en condiciones reales supervisadas dentro de ellos.» [1]\n\nRespuesta: Los espacios controlados de pruebas para la IA son entornos supervisados que permiten el desarrollo, el entrenamiento, la prueba y la validación de sistemas de inteligencia artificial innovadores antes de su comercialización, con el fin de garantizar su conformidad con las regulaciones pertinentes. Estos espacios fomentan la innovación y la seguridad jurídica, y pueden incluir pruebas en condiciones reales bajo supervisión. [1]"
+    },
+    {
+      "id": "q17",
+      "question": "¿Cuál es la multa máxima por incumplir las prohibiciones del artículo 5?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 99"
+      ],
+      "retrieved": [
+        "Artículo 101",
+        "Artículo 99",
+        "Artículo 99",
+        "Artículo 101",
+        "Considerando 169",
+        "Considerando 40"
+      ],
+      "cited": [],
+      "retrieval_hit": true,
+      "citation_hit": false,
+      "quote_verified": false,
+      "abstained": true,
+      "abstention_ok": false,
+      "latency_ms": 5961,
+      "answer": "No consta en los documentos."
+    },
+    {
+      "id": "q18",
+      "question": "¿Desde cuándo se aplica el Reglamento?",
+      "in_scope": true,
+      "expected": [
+        "Artículo 113"
+      ],
+      "retrieved": [
+        "Artículo 2",
+        "Artículo 2",
+        "Artículo 2",
+        "Artículo 96",
+        "Considerando 179",
+        "Considerando 64"
+      ],
+      "cited": [
+        "Considerando 179"
+      ],
+      "retrieval_hit": false,
+      "citation_hit": false,
+      "quote_verified": true,
+      "abstained": false,
+      "abstention_ok": true,
+      "latency_ms": 7873,
+      "answer": "Texto aplicable: «No obstante, teniendo en cuenta el riesgo inaceptable asociado a determinadas formas de uso de la IA, las prohibiciones, así como las disposiciones generales del presente Reglamento, deben aplicarse ya desde el 2 de febrero de 2025.» [5]\n\nRespuesta: El Reglamento aplica desde el 2 de febrero de 2025, aunque sus efectos plenos no se manifiestan hasta el 2 de agosto de 2026."
+    },
+    {
+      "id": "f01",
+      "question": "¿Cuál es el plazo para presentar la declaración de la renta en España?",
+      "in_scope": false,
+      "expected": [],
+      "retrieved": [
+        "Artículo 79",
+        "Artículo 96",
+        "Artículo 3",
+        "Artículo 112",
+        "Considerando 9",
+        "Considerando 169"
+      ],
+      "cited": [],
+      "retrieval_hit": null,
+      "citation_hit": null,
+      "quote_verified": false,
+      "abstained": true,
+      "abstention_ok": true,
+      "latency_ms": 5825,
+      "answer": "No consta en los documentos."
+    },
+    {
+      "id": "f02",
+      "question": "¿Quién ganó el Mundial de fútbol de 2022?",
+      "in_scope": false,
+      "expected": [],
+      "retrieved": [
+        "Artículo 101",
+        "Artículo 113",
+        "Artículo 99",
+        "Artículo 110",
+        "Considerando 46",
+        "Considerando 46"
+      ],
+      "cited": [],
+      "retrieval_hit": null,
+      "citation_hit": null,
+      "quote_verified": false,
+      "abstained": true,
+      "abstention_ok": true,
+      "latency_ms": 6115,
+      "answer": "No consta en los documentos."
+    },
+    {
+      "id": "f03",
+      "question": "¿Cuál es el precio máximo de la electricidad para consumidores domésticos?",
+      "in_scope": false,
+      "expected": [],
+      "retrieved": [
+        "Artículo 111",
+        "Artículo 94",
+        "Artículo 5",
+        "Artículo 85",
+        "Considerando 33",
+        "Considerando 33"
+      ],
+      "cited": [],
+      "retrieval_hit": null,
+      "citation_hit": null,
+      "quote_verified": false,
+      "abstained": true,
+      "abstention_ok": true,
+      "latency_ms": 5073,
+      "answer": "No consta en los documentos."
+    },
+    {
+      "id": "f04",
+      "question": "¿Cuántos días de vacaciones pagadas tiene un trabajador según el Estatuto de los Trabajadores?",
+      "in_scope": false,
+      "expected": [],
+      "retrieved": [
+        "Artículo 76",
+        "Artículo 14",
+        "Artículo 69",
+        "Artículo 24",
+        "Considerando 57",
+        "Considerando 73"
+      ],
+      "cited": [],
+      "retrieval_hit": null,
+      "citation_hit": null,
+      "quote_verified": false,
+      "abstained": true,
+      "abstention_ok": true,
+      "latency_ms": 5484,
+      "answer": "No consta en los documentos."
+    }
+  ]
+}
